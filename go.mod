@@ -3,7 +3,7 @@ module go.unistack.org/micro-config-service/v5
 go 1.26.3
 
 require (
-	dario.cat/mergo v1.0.2
+	dario.cat/mergo v1.1.0
 	go.unistack.org/micro-client-http/v5 v5.0.2
 	go.unistack.org/micro-proto/v5 v5.0.0
 	go.unistack.org/micro-server-http/v5 v5.0.1
